@@ -1,0 +1,25 @@
+# Python environment
+venv/
+.venv/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# Cache and logs
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

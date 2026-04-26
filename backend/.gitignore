@@ -1,0 +1,17 @@
+# Maven build output
+/target/
+
+# Eclipse / IntelliJ
+*.iml
+.idea/
+*.ipr
+*.iws
+*.classpath
+*.project
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
